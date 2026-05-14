@@ -1,1 +1,6 @@
-I built a simple 2-tier Kubernetes project using MongoDB and Mongo Express. MongoDB works as the database, while Mongo Express provides a web interface to access it. I used Deployments to run and manage containers, Services for networking and communication, Secrets to store usernames and passwords securely, and ConfigMaps to store normal configuration values. This project helped me understand container deployment, internal networking, scaling, and basic Kubernetes architecture.
+I built a simple 2-tier Kubernetes project using MongoDB and Mongo Express.
+MongoDB works as the database, while Mongo Express provides a web interface to access it.
+I used Deployments to run and manage containers, Services for networking and communication,
+Secrets to store usernames and passwords securely,
+and ConfigMaps to store normal configuration values. 
+This project helped me understand container deployment, internal networking, scaling, and basic Kubernetes architecture.
